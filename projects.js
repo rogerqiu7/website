@@ -8,6 +8,17 @@ const projectsSection = document.getElementById('portfolio');
 const projects = [
   {
     img: {
+      src: './img/rpi.jpg',
+      alt: 'rpi',
+    },
+    title: 'Orbital Telemetry & Command System',
+    type: ['C++', 'Embedded Systems', 'July, 2026'],
+    description: 'Implemented shared C++ flight-computer logic for both host (Windows desktop) and embedded firmware (Raspberry Pico), including spacecraft modes, command validation, fault handling, and telemetry generation.',
+    technologies: ['C++', 'Embedded Systems', 'Raspberry Pi Pico'],
+    source: 'https://github.com/rogerqiu7/OTCS',
+  },
+  {
+    img: {
       src: './img/orderbook.png',
       alt: 'orderbook',
     },
