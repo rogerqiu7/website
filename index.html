@@ -1,153 +1,96 @@
+<!doctype html>
 <html lang="en">
 <head>
-  <!-- Meta information for compatibility and viewport settings -->
-  <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <!-- Tab Icon -->
-  <link rel="icon" href="img/favicon.ico" type="image/png" />
-
-  <!-- Tab Name -->
-  <title>Roger Qiu Portfolio</title>
-  
-  <!-- Link to Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600;700;800&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet" />
-  
-  <!-- Link to Font Awesome for icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css" integrity="sha512-xh6O/CkQoPOWDdYTDqeRdPCVd1SpvCA9XXcUnZS2FmJNp1coAFzvtCN9BmamE+4aHK8yyUHUSCcJHgXloTyT2A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  
-  <!-- Link to external stylesheet -->
-  <link rel="stylesheet" href="styles.css" />
-  
-  <!-- Links to external JavaScript files with the defer attribute -->
-  <script src="projects.js" type="text/javascript" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0d1420">
+  <meta name="description" content="Roger Qiu, AI Engineer at Accenture and AI Research Assistant at Georgia Tech. Selected work in LLM post-training, model evaluation, and inference.">
+  <link rel="icon" href="img/favicon.ico">
+  <link rel="stylesheet" href="styles.css">
+  <title>Roger Qiu | AI Engineering &amp; Research</title>
 </head>
-
 <body>
-  <nav id="navbar" class="flex bg-white">
-
-    <div id="nav-icon" class="nav_icon__container">
-      <img id="icon" alt="icon" src="img/favicon-32.png">
-    </div>
-
-    <ul id="nav-menu-links" class="nav_menu__container">
-      <li><a href="#about">About</a></li>
-      <li><a href="#portfolio">Portfolio</a></li>
-    </ul>
-  </nav>
-
-  <!-- About section with profile details -->
-  <section id="about" class="about bg-white">
-
-    <div class="about-container">
-
-      <!-- Adding the profile image -->
-      <img src="img/profile.png" alt="Profile picture of Roger Qiu" class="profile-pic"/>
-
-      <h1>Hi, I'm Roger Qiu, welcome to my personal website! </h1>
-      <!-- Introduction and bio -->
-      <p>
-        I'm a Senior Software Engineer at <a href="https://www.jpmorganchase.com/" target="_blank">JP Morgan Chase</a> and currently pursuing a Master's in  Computer Science at <a href="https://www.gatech.edu/" target="_blank">Georgia Tech</a>, with an expected graduation date of December 2027.
-        <br />
-        <br />
-        I'm particularly interested in high-performance infrastructure, distributed systems, and intelligent automation—combining systems design with AI to solve complex engineering problems.
-      </p>
-
-      <!-- Social media links and Resume button -->
-      <div class="socials__container">
-        <h6>LET'S CONNECT</h6>
-        <ul class="icons_social__container flex">
-
-          <li class="social_link"><a aria-label="Linkedin" target="_blank" href="https://www.linkedin.com/in/rogerqiu7/"><i class="fa-brands fa-linkedin-in"></i></a></li>
-
-          <li class="social_link"><a aria-label="Github" target="_blank" href="https://github.com/rogerqiu7"><i class="fa-brands fa-github"></i></a></li>
-
-        </ul>
+  <div id="rq-benchmark-studio">
+    <header class="bs-header" id="bs-home">
+      <div class="bs-wrap bs-bar">
+        <a class="bs-name" href="#bs-home">Roger Qiu</a>
+        <nav aria-label="Page sections">
+          <a href="#bs-research">Research</a>
+          <a href="#bs-projects">Projects</a>
+          <a href="#bs-experience">Experience</a>
+        </nav>
       </div>
-    </div>
-
-    <!-- Skills, Models, and Languages lists -->
-    <div class="stack-container">
-
-      <div class="row">
-        <div class="column">
-          <h2>Education</h2>
-          <ul class="about-coding_langs">
-            <li>Master of Science - Computer Science, Georgia Institute of Technology, December 2027</li>
-            <li>Master of Science - Applied Data Science, University of San Diego, August 2024</li>
-            <li>Bachelor of Science - Healthcare Management, Saint Louis University, May 2019</li>
-          </ul>
+    </header>
+    <main class="bs-wrap">
+      <section class="bs-hero" aria-labelledby="bs-headline">
+        <img class="bs-portrait" src="img/profile.png" width="192" height="192" alt="Roger Qiu">
+        <div class="bs-hero-copy">
+          <p class="bs-role">AI Engineer at Accenture <span aria-hidden="true">/</span> AI Research Assistant at Georgia Tech</p>
+          <h1 id="bs-headline">Training models.<br>Measuring what changes.</h1>
+          <p class="bs-lede">I work on LLM post-training, model evaluation, and inference. I fine-tune open-weight models and measure how they behave in held-out tests and under serving load.</p>
+          <nav class="bs-actions" aria-label="Resume and profiles">
+            <a class="bs-primary" href="https://github.com/rogerqiu7/website/blob/main/resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+            <a href="https://www.linkedin.com/in/rogerqiu7/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a href="https://www.credly.com/users/yicong-qiu#badge-portfolio" target="_blank" rel="noreferrer">Certifications <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/rogerqiu7" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </nav>
         </div>
-      </div>
+      </section>
 
-      <div class="row">
-        <div class="column">
-          <h2>Skills</h2>
-          <ul class="about-coding_langs">
-            <li>C++ (STL, Multithreading, Memory Management)</li>
-            <li>Systems Programming (Linux, TCP/IP, Epoll, Networking)</li>
-            <li>Python (AI/ML, Agent Development, PyTorch)</li>
-            <li>AWS (S3, Lambda, Bedrock, SageMaker, Redshift)</li>
-            <li>Distributed Systems & Data Infrastructure</li>
-            <li>Kubernetes / Docker</li>
-            <li>Terraform & CI/CD Pipelines</li>
-            <li>AI Agents & LLM Applications</li>
-          </ul>
+      <section class="bs-section" aria-labelledby="bs-research">
+        <h2 id="bs-research">Research</h2>
+        <article class="bs-feature">
+          <div class="bs-feature-main">
+            <p class="bs-label">Independent research</p>
+            <h3>ModelLab</h3>
+            <p>Fine-tuned Qwen3-4B on reviewed examples and preference pairs, evaluated it on held-out retail support tasks, and served it with vLLM on an AWS EC2 NVIDIA L4 instance.</p>
+            <a class="bs-inline" href="https://github.com/rogerqiu7/ModelLab" target="_blank" rel="noreferrer">View research on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+          <dl class="bs-results">
+            <div><dt>Held-out ticket labeling and extraction</dt><dd>47/50</dd><dd class="bs-note">Base Qwen3 scored 40/50</dd></div>
+            <div><dt>P95 completion latency</dt><dd>2.80 s</dd><dd class="bs-note">At 125 concurrent requests on one L4</dd></div>
+          </dl>
+        </article>
+        <article class="bs-research-row">
+          <h3>Agentic AI research at Georgia Tech</h3>
+          <p>Building a system that uses LLMs and knowledge graphs to recommend peer connections for online students.</p>
+        </article>
+      </section>
+
+      <section class="bs-section" aria-labelledby="bs-projects">
+        <h2 id="bs-projects">Other Projects</h2>
+        <div class="bs-project-grid">
+          <article class="bs-project">
+            <h3><a href="https://github.com/rogerqiu7/pizza-agent-project" target="_blank" rel="noreferrer">Pizza Review &amp; Support Agent <span aria-hidden="true">↗</span></a></h3>
+            <p>Routes customer questions to a review-search specialist or a support tool that collects missing order details and creates a ticket.</p>
+            <p class="bs-label">Python · LangChain · Chroma</p>
+          </article>
+          <article class="bs-project">
+            <h3><a href="https://github.com/rogerqiu7/flow-signal" target="_blank" rel="noreferrer">Flow Signal <span aria-hidden="true">↗</span></a></h3>
+            <p class="bs-label">GitHub repository</p>
+          </article>
         </div>
+      </section>
 
-        <div class="column">
-          <h2>AI & Machine Learning</h2>
-          <!-- Models list -->
-          <ul class="about-coding_langs">
-            <li>LLM Applications & AI Agents (AWS Bedrock)</li>
-            <li>Model Integration & Tooling (Python SDKs)</li>
-            <li>Deep Learning (PyTorch, CNNs, Transfer Learning)</li>
-            <li>Experiment Tracking (MLflow)</li>
-            <li>Model Deployment (Gradio, Hugging Face)</li>
-          </ul>
-        </div>
-
-        <div class="column">
-          <h2>Experience</h2>
-          <ul class="about-coding_langs">
-            <li>
-              Senior Software Engineer - JPMorgan Chase  
-              → Built AI agents using AWS Bedrock to automate engineering workflows (80% effort reduction)
-            </li>
-            <li>
-              Software Engineer - JPMorgan Chase  
-              → Designed cloud infrastructure for petabyte-scale ML workloads with 99% uptime
-            </li>
-            <li>
-              Data Engineer - Cohere Health  
-              → Optimized PySpark pipelines, reducing ETL runtime by 80%
-            </li>
-          </ul>
-        </div>
-
-      </div>
-    </div>
-
-  </section>
-
-  <!-- Portfolio section -->
-  <section id="portfolio" class="projects"></section>
-
-  <!-- Footer with GitHub link and dummy text -->
-  <footer class="flex bg-white">
-
-    <a href="https://github.com/rogerqiu7/Web-Portfolio" target="_blank" class="title-text">GitHub Page Repo</a>
-
-    <a href="https://github.com/rogerqiu7?tab=repositories" target="_blank" class="title-text">More Projects</a>
-
-    <a href="https://github.com/rogerqiu7/Web-Portfolio/blob/main/LICENSE.txt" target="_blank" class="title-text">Terms & License</a>
-
-    <div class="footer__container">
-      <p class="dummy-text">© 2023 Roger Qiu.</p>
-    </div>
-
-  </footer>
-
+      <section class="bs-section" aria-labelledby="bs-experience">
+        <h2 id="bs-experience">Experience</h2>
+        <dl class="bs-experience">
+          <div><dt>AI Engineer <span>Accenture</span></dt><dd>Built enterprise GenAI prototypes integrating LLMs, retrieval systems, and APIs.</dd></div>
+          <div><dt>Senior Software Engineer <span>JPMorgan Chase</span></dt><dd>Built internal AI agents and AWS data infrastructure for petabyte-scale ML and analytics workloads.</dd></div>
+          <div><dt>Data Engineer <span>Cohere Health</span></dt><dd>Optimized PySpark pipelines, reducing Airflow job runtimes by up to 80%.</dd></div>
+        </dl>
+      </section>
+      <section class="bs-section bs-education" aria-labelledby="bs-education">
+        <h2 id="bs-education">Education</h2>
+        <dl class="bs-experience">
+          <div><dt>M.S. Computer Science <span>Georgia Tech</span></dt><dd>Expected August 2027</dd></div>
+          <div><dt>M.S. Data Science <span>University of San Diego</span></dt><dd>August 2024</dd></div>
+          <div><dt>B.S. Healthcare Management <span>Saint Louis University</span></dt><dd>May 2019</dd></div>
+        </dl>
+      </section>
+    </main>
+    <footer class="bs-wrap bs-footer"><a href="#bs-home">Back to top ↑</a></footer>
+  </div>
 </body>
 </html>
