@@ -46,15 +46,23 @@
           <div class="bs-feature-main">
             <p class="bs-label">Independent research</p>
             <h3>ModelLab</h3>
-            <p>Fine-tuned Qwen3-4B on reviewed examples and preference pairs, evaluated it on held-out retail support tasks, and served it with vLLM on an AWS EC2 NVIDIA L4 instance.</p>
+            <p>I used knowledge distillation, supervised fine-tuning, and preference optimization to adapt Qwen3 4B, a small open-weight model, for retail support. I evaluated it against GPT-6 Luna, then load-tested the trained model on AWS EC2 and the Luna API at comparable concurrency levels to estimate when EC2 compute costs would fall below API costs.</p>
             <div class="bs-actions">
               <button type="button" disabled>Paper in arXiv</button>
               <a href="https://github.com/rogerqiu7/ModelLab" target="_blank" rel="noreferrer">Code in GitHub <span aria-hidden="true">↗</span></a>
             </div>
           </div>
           <dl class="bs-results">
-            <div><dt>Held-out ticket labeling and extraction</dt><dd>47/50</dd><dd class="bs-note">Base Qwen3 scored 40/50</dd></div>
-            <div><dt>P95 completion latency</dt><dd>2.80 s</dd><dd class="bs-note">At 125 concurrent requests on one L4</dd></div>
+            <div>
+              <dt>Held-out ticket labeling and extraction</dt>
+              <dd>47/50 vs. 46/50</dd>
+              <dd class="bs-note">Qwen3 vs. GPT-6 Luna</dd>
+            </div>
+            <div>
+              <dt>Estimated compute-only break-even vs. the GPT-6 Luna API</dt>
+              <dd>~11.4</dd>
+              <dd class="bs-note">Concurrent requests on average (~24,700 requests/hour)</dd>
+            </div>
           </dl>
         </article>
       </section>
