@@ -30,12 +30,14 @@ a[href]:hover { text-decoration: underline; text-underline-offset: .22em; }
 .bs-hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 20px clamp(20px, 5vw, 54px); padding-block: clamp(34px, 6.5vw, 65px) clamp(30px, 5vw, 48px); }
 .bs-hero-copy { grid-row: 1; grid-column: 1; }
 .bs-portrait { grid-column: 2; grid-row: 1; display: block; width: clamp(126px, 20vw, 216px); height: auto; aspect-ratio: 1; border-radius: 50%; border: 1px solid var(--bs-rule); object-fit: cover; }
-.bs-role { font-size: 15px; color: var(--bs-accent); font-weight: 600; }
+.bs-role { margin-top: 16px; font-size: 15px; color: var(--bs-accent); font-weight: 600; }
 .bs-role span { padding-inline: 4px; color: var(--bs-muted); }
-h1 { margin-top: 10px; font-size: clamp(36px, 6.1vw, 68px); line-height: 1.04; letter-spacing: -.058em; font-weight: 670; }
+.bs-hero h1 { font-size: clamp(36px, 5.2vw, 52px); line-height: 1.08; letter-spacing: -.045em; font-weight: 670; }
+.bs-subtitle { margin-top: 7px; color: var(--bs-text); font-size: clamp(19px, 2.4vw, 24px); line-height: 1.3; font-weight: 600; }
 p, .bs-experience dd { color: var(--bs-muted); }
-.bs-lede { max-width: 55ch; margin-top: 14px; }
+.bs-lede { max-width: 60ch; margin-top: 12px; }
 .bs-actions { margin-top: 19px; display: flex; flex-wrap: wrap; gap: 8px; }
+.bs-role + .bs-actions { margin-top: 12px; }
 .bs-actions :is(a, button) {
   min-height: 44px;
   display: inline-flex;
