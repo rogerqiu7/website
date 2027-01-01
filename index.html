@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#0d1420">
   <meta name="description" content="Roger Qiu, AI Engineer at Accenture and AI Research Assistant at Georgia Tech. Selected work in LLM post-training, model evaluation, and inference.">
   <link rel="icon" href="img/favicon.ico">
-  <link rel="stylesheet" href="styles.css?v=benchmark-studio">
+  <link rel="stylesheet" href="styles.css?v=benchmark-studio-2">
   <title>Roger Qiu | AI Engineering &amp; Research</title>
 </head>
 <body>
@@ -24,7 +24,7 @@
     </header>
     <main class="bs-wrap">
       <section class="bs-hero" aria-labelledby="bs-headline">
-        <img class="bs-portrait" src="img/profile.png" width="192" height="192" alt="Roger Qiu">
+        <img class="bs-portrait" src="img/profile.png" width="216" height="216" alt="Roger Qiu">
         <div class="bs-hero-copy">
           <p class="bs-role">AI Engineer at Accenture <span aria-hidden="true">/</span> AI Research Assistant at Georgia Tech</p>
           <h1 id="bs-headline">Training models.<br>Measuring what changes.</h1>
@@ -32,6 +32,7 @@
           <nav class="bs-actions" aria-label="Resume and profiles">
             <a class="bs-primary" href="https://github.com/rogerqiu7/website/blob/main/resume.pdf" target="_blank" rel="noreferrer">Resume</a>
             <a href="https://www.linkedin.com/in/rogerqiu7/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+            <button type="button" disabled>Google Scholar</button>
             <a href="https://www.credly.com/users/yicong-qiu#badge-portfolio" target="_blank" rel="noreferrer">Certifications <span aria-hidden="true">↗</span></a>
             <a href="https://github.com/rogerqiu7" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
           </nav>
@@ -45,7 +46,10 @@
             <p class="bs-label">Independent research</p>
             <h3>ModelLab</h3>
             <p>Fine-tuned Qwen3-4B on reviewed examples and preference pairs, evaluated it on held-out retail support tasks, and served it with vLLM on an AWS EC2 NVIDIA L4 instance.</p>
-            <a class="bs-inline" href="https://github.com/rogerqiu7/ModelLab" target="_blank" rel="noreferrer">View research on GitHub <span aria-hidden="true">↗</span></a>
+            <div class="bs-actions">
+              <button type="button" disabled>Paper in arXiv</button>
+              <a href="https://github.com/rogerqiu7/ModelLab" target="_blank" rel="noreferrer">Code in GitHub <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
           <dl class="bs-results">
             <div><dt>Held-out ticket labeling and extraction</dt><dd>47/50</dd><dd class="bs-note">Base Qwen3 scored 40/50</dd></div>
@@ -62,13 +66,29 @@
         <h2 id="bs-projects">Other Projects</h2>
         <div class="bs-project-grid">
           <article class="bs-project">
-            <h3><a href="https://github.com/rogerqiu7/pizza-agent-project" target="_blank" rel="noreferrer">Pizza Review &amp; Support Agent <span aria-hidden="true">↗</span></a></h3>
+            <h3>Pizza Review &amp; Support Agent</h3>
             <p>Routes customer questions to a review-search specialist or a support tool that collects missing order details and creates a ticket.</p>
             <p class="bs-label">Python · LangChain · Chroma</p>
+            <div class="bs-actions">
+              <button type="button" disabled>Paper in arXiv</button>
+              <a href="https://github.com/rogerqiu7/pizza-agent-project" target="_blank" rel="noreferrer">Code in GitHub <span aria-hidden="true">↗</span></a>
+            </div>
           </article>
           <article class="bs-project">
-            <h3><a href="https://github.com/rogerqiu7/flow-signal" target="_blank" rel="noreferrer">Flow Signal <span aria-hidden="true">↗</span></a></h3>
-            <p class="bs-label">GitHub repository</p>
+            <h3>Flow Signal</h3>
+            <div class="bs-actions">
+              <button type="button" disabled>Paper in arXiv</button>
+              <a href="https://github.com/rogerqiu7/flow-signal" target="_blank" rel="noreferrer">Code in GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="bs-project">
+            <h3>FoodVision Deep Learning Classifier</h3>
+            <p>A PyTorch image classifier for food photos, trained using transfer learning and served through a Gradio demo.</p>
+            <p class="bs-label">PyTorch · MLflow · Gradio</p>
+            <div class="bs-actions">
+              <a href="https://huggingface.co/spaces/rogerqiu77/foodvision-deep-learning-classifier" target="_blank" rel="noreferrer">Hugging Face Space <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/rogerqiu7/foodvision-deep-learning-classifier" target="_blank" rel="noreferrer">Code in GitHub <span aria-hidden="true">↗</span></a>
+            </div>
           </article>
         </div>
       </section>
